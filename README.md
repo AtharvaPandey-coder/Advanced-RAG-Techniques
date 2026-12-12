@@ -1,8 +1,10 @@
-# Advanced RAG Techniques
+## Advanced RAG Techniques
 
-A hands-on collection of advanced Retrieval-Augmented Generation (RAG) techniques, implemented using **LangChain** and **LangGraph**. This repository focuses on understanding concepts, experimenting with implementations, and building practical applications.
+A hands-on exploration of advanced Retrieval-Augmented Generation (RAG) techniques using LangChain and LangGraph.
 
-Currently exploring **Self-RAG** through step-by-step implementations.
+This repository focuses on understanding RAG architectures, experimenting with different retrieval and generation strategies, and implementing intelligent workflows through practical notebooks.
+
+Currently exploring Self-RAG and its retrieval, evaluation, and refinement mechanisms.
 
 ## 📌 Current Focus: Self-RAG
 
