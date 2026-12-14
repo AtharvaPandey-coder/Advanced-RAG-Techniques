@@ -6,12 +6,11 @@ This repository focuses on understanding RAG architectures, experimenting with d
 
 Currently exploring Self-RAG and its retrieval, evaluation, and refinement mechanisms.
 
-## 📌 Current Focus: Self-RAG
+## 🚀 Current Focus: Self-RAG
 
-Self-RAG (Self-Reflective Retrieval-Augmented Generation) is an advanced RAG approach that enables an LLM to decide when retrieval is needed rather than retrieving documents for every query.
+Self-RAG (Self-Reflective Retrieval-Augmented Generation) is an advanced RAG approach that enables an LLM to decide when external retrieval is necessary and evaluate the quality and reliability of its generated responses.
 
-The current notebook explores the initial workflow of Self-RAG, including retrieval decisions and conditional routing using LangGraph.
-
+The current implementation explores a workflow that combines conditional retrieval, document evaluation, answer generation, and iterative refinement.
 ## 🛠️ Concepts Covered
 
 ### 1. ChatPromptTemplate
