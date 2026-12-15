@@ -11,7 +11,7 @@ Currently exploring Self-RAG and its retrieval, evaluation, and refinement mecha
 Self-RAG (Self-Reflective Retrieval-Augmented Generation) is an advanced RAG approach that enables an LLM to decide when external retrieval is necessary and evaluate the quality and reliability of its generated responses.
 
 The current implementation explores a workflow that combines conditional retrieval, document evaluation, answer generation, and iterative refinement.
-## 🛠️ Concepts Covered
+
 
 ### 1. ChatPromptTemplate
 
