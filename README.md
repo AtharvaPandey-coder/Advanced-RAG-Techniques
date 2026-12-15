@@ -12,6 +12,21 @@ Self-RAG (Self-Reflective Retrieval-Augmented Generation) is an advanced RAG app
 
 The current implementation explores a workflow that combines conditional retrieval, document evaluation, answer generation, and iterative refinement.
 
+## 📂 Repository Structure
+
+Advanced-RAG-Techniques/
+│
+├── self_rag_1.ipynb
+├── self_rag_2.ipynb
+├── self_rag_3.ipynb
+├── self_rag_4.ipynb
+├── self_rag_5.ipynb
+├── self_rag_6.ipynb
+├── self_rag_7.ipynb
+│
+├── notes.txt
+└── README.md
+
 
 ### 1. ChatPromptTemplate
 
