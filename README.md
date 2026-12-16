@@ -156,8 +156,8 @@ This repository will be expanded gradually with:
 - [ ] Additional advanced RAG techniques
 - [ ] Practical experiments and comparisons
 
-## 🎯 Goal
+## 🎯 Objective
 
-The goal of this repository is to develop a practical understanding of advanced RAG architectures, explore their implementation using LangChain and LangGraph, and build the ability to design and implement these systems independently.
+The goal is to build a strong practical understanding of advanced RAG systems, learn how to design retrieval and evaluation workflows, and develop the ability to implement these architectures independently using LangChain and LangGraph.
 
-*This repository is a work in progress and will be updated as new concepts and implementations are explored.*
+This repository is a work in progress and will be updated as new concepts, experiments, and implementations are added.
